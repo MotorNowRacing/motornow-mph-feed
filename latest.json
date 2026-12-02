@@ -4,12 +4,12 @@
   "publishable": true,
   "status": "AUTO_PUBLISHED_CORRECTABLE",
   "race": {
-    "id": "2026-11-24-le-mans-fm7-24h-race-start-special-france",
-    "title": "Le Mans FM7 - 24h race start special, France",
-    "date": "24/11/2026",
-    "completed_at": "2026-11-24T23:42:00+01:00",
-    "session_id": "2026_11_24_23_42_RACE",
-    "source": "https://es3.assettohosting.com:50834/results/download/2026_11_24_23_42_RACE.json",
+    "id": "2026-12-01-cota-mp-h-grand-prix-usa",
+    "title": "COTA MP-H Grand Prix, USA",
+    "date": "01/12/2026",
+    "completed_at": "2026-12-01T23:16:00+01:00",
+    "session_id": "2026_12_1_23_16_RACE",
+    "source": "https://es3.assettohosting.com:50834/results/download/2026_12_1_23_16_RACE.json",
     "pole_driver": "Eric Fructuoso",
     "pole_status": "inferred_from_grid",
     "has_postrace_correction": false,
@@ -18,39 +18,39 @@
         "position": 1,
         "driver": "Eric Fructuoso",
         "team": "Ninety Two eSports",
-        "laps": 25,
-        "best_lap_ms": 202867,
+        "laps": 33,
+        "best_lap_ms": 110849,
         "grid_position": 1,
         "penalty_seconds": 0.0,
-        "points": 26
+        "points": 27
       },
       {
         "position": 2,
         "driver": "César Matarín",
         "team": "Road Cavaliers",
-        "laps": 25,
-        "best_lap_ms": 203441,
+        "laps": 33,
+        "best_lap_ms": 111402,
         "grid_position": 2,
         "penalty_seconds": 0.0,
         "points": 18
       },
       {
         "position": 3,
-        "driver": "Hugo Gómez",
-        "team": "MNTeam",
-        "laps": 25,
-        "best_lap_ms": 200937,
+        "driver": "José Ramón García",
+        "team": "CRT",
+        "laps": 33,
+        "best_lap_ms": 112837,
         "grid_position": 3,
         "penalty_seconds": 0.0,
-        "points": 16
+        "points": 15
       },
       {
         "position": 4,
         "driver": "Dani Martínez",
         "team": "MNTeam",
-        "laps": 24,
-        "best_lap_ms": 207821,
-        "grid_position": 5,
+        "laps": 32,
+        "best_lap_ms": 113066,
+        "grid_position": 4,
         "penalty_seconds": 0.0,
         "points": 12
       },
@@ -58,53 +58,22 @@
         "position": 5,
         "driver": "José Fructuoso",
         "team": "Ninety Two eSports",
-        "laps": 24,
-        "best_lap_ms": 209507,
-        "grid_position": 8,
+        "laps": 32,
+        "best_lap_ms": 113739,
+        "grid_position": 5,
         "penalty_seconds": 0.0,
         "points": 9
       },
       {
         "position": 6,
-        "driver": "Arnau Bardina",
-        "team": "Road Cavaliers",
-        "laps": 24,
-        "best_lap_ms": 207211,
-        "grid_position": 7,
-        "penalty_seconds": 0.0,
-        "points": 7
-      },
-      {
-        "position": 7,
         "driver": "Fernando Morón",
         "team": "MotorNow",
-        "laps": 24,
-        "best_lap_ms": 208472,
-        "grid_position": 9,
-        "penalty_seconds": 0.0,
-        "points": 5
-      },
-      {
-        "position": 8,
-        "driver": "Fali",
-        "team": "Canal 47",
-        "laps": 24,
-        "best_lap_ms": 208870,
+        "laps": 5,
+        "best_lap_ms": 114731,
         "grid_position": 6,
-        "penalty_seconds": 0.0,
-        "points": 3
-      },
-      {
-        "position": 9,
-        "driver": "José Ramón García",
-        "team": "CRT",
-        "laps": 15,
-        "best_lap_ms": 209483,
-        "grid_position": 4,
         "penalty_seconds": 0.0,
         "points": 0
       }
-    ],
-    "poster_url": "https://raw.githubusercontent.com/MotorNowRacing/motornow-mph-feed/main/assets/posters/2026_11_24_23_42_RACE/podio.png"
+    ]
   }
 }

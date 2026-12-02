@@ -3,25 +3,25 @@
   "season": 2026,
   "publishable": true,
   "status": "ARCHIVED_SNAPSHOT",
-  "as_of_utc": "2026-11-24T22:42:00+00:00",
+  "as_of_utc": "2026-12-01T22:16:00+00:00",
   "drivers": [
     {
       "position": 1,
       "name": "Eric Fructuoso",
       "team": "Ninety Two eSports",
-      "points": 95
+      "points": 122
     },
     {
       "position": 2,
       "name": "César Matarín",
       "team": "Road Cavaliers",
-      "points": 82
+      "points": 100
     },
     {
       "position": 3,
       "name": "Dani Martínez",
       "team": "MNTeam",
-      "points": 45
+      "points": 57
     },
     {
       "position": 4,
@@ -31,21 +31,21 @@
     },
     {
       "position": 5,
+      "name": "José Fructuoso",
+      "team": "Ninety Two eSports",
+      "points": 33
+    },
+    {
+      "position": 6,
       "name": "Fernando Morón",
       "team": "MotorNow",
       "points": 32
     },
     {
-      "position": 6,
+      "position": 7,
       "name": "Fali",
       "team": "Canal 47",
       "points": 25
-    },
-    {
-      "position": 7,
-      "name": "José Fructuoso",
-      "team": "Ninety Two eSports",
-      "points": 24
     },
     {
       "position": 8,
@@ -55,15 +55,15 @@
     },
     {
       "position": 9,
-      "name": "Arnau Bardina",
-      "team": "Road Cavaliers",
-      "points": 19
+      "name": "José Ramón García",
+      "team": "CRT",
+      "points": 20
     },
     {
       "position": 10,
-      "name": "José Ramón García",
-      "team": "CRT",
-      "points": 5
+      "name": "Arnau Bardina",
+      "team": "Road Cavaliers",
+      "points": 19
     },
     {
       "position": 11,
@@ -76,17 +76,17 @@
     {
       "position": 1,
       "team": "Ninety Two eSports",
-      "points": 119
+      "points": 155
     },
     {
       "position": 2,
       "team": "Road Cavaliers",
-      "points": 101
+      "points": 119
     },
     {
       "position": 3,
       "team": "MNTeam",
-      "points": 78
+      "points": 90
     },
     {
       "position": 4,
@@ -100,16 +100,16 @@
     },
     {
       "position": 6,
-      "team": "VLCRB TEAM",
-      "points": 21
+      "team": "CRT",
+      "points": 22
     },
     {
       "position": 7,
-      "team": "CRT",
-      "points": 7
+      "team": "VLCRB TEAM",
+      "points": 21
     }
   ],
   "teams_status": "ORGANIZER_APPROVED_SUM_OF_DRIVER_POINTS",
-  "source_session_id": "2026_11_24_23_42_RACE",
+  "source_session_id": "2026_12_1_23_16_RACE",
   "revision_policy": "Can be updated after penalties or race corrections"
 }
