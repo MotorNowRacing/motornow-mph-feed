@@ -3,43 +3,43 @@
   "season": 2026,
   "publishable": true,
   "status": "ARCHIVED_SNAPSHOT",
-  "as_of_utc": "2026-12-01T22:16:00+00:00",
+  "as_of_utc": "2026-12-15T22:13:00+00:00",
   "drivers": [
     {
       "position": 1,
       "name": "Eric Fructuoso",
       "team": "Ninety Two eSports",
-      "points": 122
+      "points": 141
     },
     {
       "position": 2,
       "name": "César Matarín",
       "team": "Road Cavaliers",
-      "points": 100
+      "points": 125
     },
     {
       "position": 3,
       "name": "Dani Martínez",
       "team": "MNTeam",
-      "points": 57
+      "points": 70
     },
     {
       "position": 4,
-      "name": "Hugo Gómez",
-      "team": "MNTeam",
-      "points": 33
+      "name": "José Fructuoso",
+      "team": "Ninety Two eSports",
+      "points": 42
     },
     {
       "position": 5,
-      "name": "José Fructuoso",
-      "team": "Ninety Two eSports",
-      "points": 33
+      "name": "Fernando Morón",
+      "team": "MotorNow",
+      "points": 39
     },
     {
       "position": 6,
-      "name": "Fernando Morón",
-      "team": "MotorNow",
-      "points": 32
+      "name": "Hugo Gómez",
+      "team": "MNTeam",
+      "points": 33
     },
     {
       "position": 7,
@@ -69,39 +69,39 @@
       "position": 11,
       "name": "Víctor Gabriel",
       "team": "CRT",
-      "points": 2
+      "points": 17
     }
   ],
   "teams": [
     {
       "position": 1,
       "team": "Ninety Two eSports",
-      "points": 155
+      "points": 183
     },
     {
       "position": 2,
       "team": "Road Cavaliers",
-      "points": 119
+      "points": 144
     },
     {
       "position": 3,
       "team": "MNTeam",
-      "points": 90
+      "points": 103
     },
     {
       "position": 4,
       "team": "MotorNow",
-      "points": 32
+      "points": 39
     },
     {
       "position": 5,
-      "team": "Canal 47",
-      "points": 25
+      "team": "CRT",
+      "points": 37
     },
     {
       "position": 6,
-      "team": "CRT",
-      "points": 22
+      "team": "Canal 47",
+      "points": 25
     },
     {
       "position": 7,
@@ -110,6 +110,6 @@
     }
   ],
   "teams_status": "ORGANIZER_APPROVED_SUM_OF_DRIVER_POINTS",
-  "source_session_id": "2026_12_1_23_16_RACE",
+  "source_session_id": "2026_12_15_23_13_RACE",
   "revision_policy": "Can be updated after penalties or race corrections"
 }
