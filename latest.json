@@ -4,13 +4,13 @@
   "publishable": true,
   "status": "AUTO_PUBLISHED_CORRECTABLE",
   "race": {
-    "id": "2026-12-15-mn-monza-f1-gp-italy",
-    "title": "MN-Monza F1 GP, Italy",
-    "date": "15/12/2026",
-    "completed_at": "2026-12-15T23:13:00+01:00",
-    "session_id": "2026_12_15_23_13_RACE",
-    "source": "https://es3.assettohosting.com:50834/results/download/2026_12_15_23_13_RACE.json",
-    "pole_driver": "Eric Fructuoso",
+    "id": "2026-12-22-mn-bahrain-f1-grand-prix-bahrain",
+    "title": "MN-Bahrain F1 Grand Prix, Bahrain",
+    "date": "22/12/2026",
+    "completed_at": "2026-12-22T23:13:00+01:00",
+    "session_id": "2026_12_22_23_13_RACE",
+    "source": "https://es3.assettohosting.com:50834/results/download/2026_12_22_23_13_RACE.json",
+    "pole_driver": "Dani Martinez",
     "pole_status": "inferred_from_grid",
     "has_postrace_correction": false,
     "results": [
@@ -18,28 +18,28 @@
         "position": 1,
         "driver": "César Matarín",
         "team": "Road Cavaliers",
-        "laps": 39,
-        "best_lap_ms": 93322,
-        "grid_position": 3,
+        "laps": 35,
+        "best_lap_ms": 102289,
+        "grid_position": 2,
         "penalty_seconds": 0.0,
         "points": 25
       },
       {
         "position": 2,
-        "driver": "Eric Fructuoso",
+        "driver": "José Fructuoso",
         "team": "Ninety Two eSports",
-        "laps": 39,
-        "best_lap_ms": 93345,
-        "grid_position": 1,
+        "laps": 35,
+        "best_lap_ms": 103335,
+        "grid_position": 3,
         "penalty_seconds": 0.0,
-        "points": 19
+        "points": 18
       },
       {
         "position": 3,
-        "driver": "Víctor Gabriel",
-        "team": "CRT",
-        "laps": 39,
-        "best_lap_ms": 94418,
+        "driver": "Fernando Morón",
+        "team": "MotorNow",
+        "laps": 35,
+        "best_lap_ms": 102767,
         "grid_position": 4,
         "penalty_seconds": 0.0,
         "points": 15
@@ -48,43 +48,22 @@
         "position": 4,
         "driver": "Dani Martínez",
         "team": "MNTeam",
-        "laps": 39,
-        "best_lap_ms": 91673,
-        "grid_position": 2,
+        "laps": 35,
+        "best_lap_ms": 102219,
+        "grid_position": 1,
         "penalty_seconds": 0.0,
-        "points": 13
+        "points": 14
       },
       {
         "position": 5,
-        "driver": "José Fructuoso",
-        "team": "Ninety Two eSports",
-        "laps": 39,
-        "best_lap_ms": 93866,
-        "grid_position": 6,
-        "penalty_seconds": 0.0,
-        "points": 9
-      },
-      {
-        "position": 6,
-        "driver": "Fernando Morón",
-        "team": "MotorNow",
-        "laps": 38,
-        "best_lap_ms": 93615,
+        "driver": "Víctor Gabriel",
+        "team": "CRT",
+        "laps": 35,
+        "best_lap_ms": 104084,
         "grid_position": 5,
         "penalty_seconds": 0.0,
-        "points": 7
-      },
-      {
-        "position": 7,
-        "driver": "Arnau Bardina",
-        "team": "Road Cavaliers",
-        "laps": 25,
-        "best_lap_ms": 94192,
-        "grid_position": 7,
-        "penalty_seconds": 0.0,
-        "points": 0
+        "points": 9
       }
-    ],
-    "poster_url": "https://raw.githubusercontent.com/MotorNowRacing/motornow-mph-feed/main/assets/posters/2026_12_15_23_13_RACE/podio.png"
+    ]
   }
 }
